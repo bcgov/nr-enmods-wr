@@ -7,8 +7,8 @@ spec:
   schedule: "0 23 * * 0,1,3" # Runs at 11pm every Sunday, Monday and Wednesday. The AQI file export starts at 8pm on Fridays and is guaranteed to finish by 8pm on Monday.
   #schedule: "0 11 * * 4" # Extra run at 11am on Thursday Oct 8 to force a sync
   timeZone: "America/Vancouver"
-  successfulJobsHistoryLimit: 2
-  failedJobsHistoryLimit: 2
+  successfulJobsHistoryLimit: 6  # 3 runs per week, this keeps up to 2 weeks of history
+  failedJobsHistoryLimit: 6
   jobTemplate:
     spec:
       template:

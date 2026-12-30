@@ -1,9 +1,13 @@
 # EnMoDS Web Reporting API Timeout Incident
 
 **Date reported:** September 28, 2026
+
 **Date resolved:** December 30, 2026
+
 **Environment:** Production
+
 **Application:** EnMoDS Web Reporting
+
 **Status:** Resolved and verified
 
 ## Problem

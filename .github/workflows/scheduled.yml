@@ -54,6 +54,8 @@ jobs:
   generate-schema-spy:
     name: Generate SchemaSpy Documentation
     runs-on: ubuntu-22.04
+    permissions:
+      contents: write
     services:
       postgres:
         image: postgis/postgis:16-3.4
@@ -104,6 +106,9 @@ jobs:
   zap_scan:
     runs-on: ubuntu-latest
     name: ZAP Scans
+    permissions:
+      contents: read
+      issues: write
     env:
       DOMAIN: apps.silver.devops.gov.bc.ca
       PREFIX: ${{ github.event.repository.name }}-test
